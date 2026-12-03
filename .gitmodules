@@ -1,0 +1,3 @@
+[submodule "vendor/stadium2-rental-editor"]
+	path = vendor/stadium2-rental-editor
+	url = https://github.com/alex-taxiera/stadium2-rental-editor.git
